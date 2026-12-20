@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wonder Lab! An explorable</title>
+  <meta name="description" content="Four playgrounds to poke, spin and explore: 3D holograms of your brain and heart, ant highways and rainbows.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="blobs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+  <header class="topbar">
+    <a href="#home" class="brand"><span class="brand-logo">🔬</span><span>Wonder Lab!</span></a>
+    <nav id="nav" aria-label="Chapters"></nav>
+    <div class="star-total" id="starTotal" title="Stars you have collected">⭐ 0/12</div>
+  </header>
+
+  <main id="main">
+    <!-- HOME -->
+    <section class="page" id="page-home">
+      <div class="hero">
+        <p class="kicker">An explorable for curious people</p>
+        <h1 class="hero-title" aria-label="Wonder Lab!">
+          <span>W</span><span>o</span><span>n</span><span>d</span><span>e</span><span>r</span>
+          <span class="gap"></span>
+          <span>L</span><span>a</span><span>b</span><span>!</span>
+        </h1>
+        <p class="hero-sub">Four playgrounds to <b>spin</b>, <b>touch</b> and <b>test</b>: 3D holograms of your <b>brain</b> and <b>heart</b>, plus ant highways and rainbows. Everything is open, so jump in anywhere!</p>
+        <a class="btn big" href="#brain">Start with the brain 🧠</a>
+      </div>
+
+      <div class="cards" id="cards"></div>
+
+      <div class="card bigidea">
+        <h2>💡 How it works</h2>
+        <div class="idea-grid">
+          <div><span class="idea-emoji">👀</span><b>Look inside</b><p>Spin a glowing 3D hologram, peek inside a raindrop, or watch a whole ant colony at work.</p></div>
+          <div><span class="idea-emoji">👆</span><b>Touch &amp; try</b><p>Tap the parts, drag the sliders and change the age. The page reacts straight away.</p></div>
+          <div><span class="idea-emoji">🎆</span><b>Find out why</b><p>Guess first, test your guess, then read the short, simple explanation.</p></div>
+        </div>
+      </div>
+
+      <div class="card finale" id="finale" hidden>
+        <h2>🏆 Wonder Lab complete!</h2>
+        <p>All 12 stars collected! You explored what every part of your brain does, how your heart pumps blood and keeps its beat, how ants find the shortest path, and why rainbows always sit at 42°. Nature is full of clever tricks. What will you explore next?</p>
+      </div>
+    </section>
+
+    <!-- CHAPTERS are built by the JavaScript files -->
+    <section class="page" id="page-brain"></section>
+    <section class="page" id="page-heart"></section>
+    <section class="page" id="page-ants"></section>
+    <section class="page" id="page-rainbow"></section>
+  </main>
+
+  <footer class="foot">
+    Made for Hack Club's Explorables Challenge · plain HTML, CSS &amp; JavaScript · <a href="https://github.com/" id="srcLink">source code</a>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <script src="js/core.js"></script>
+  <script src="js/holo.js"></script>
+  <script src="js/brain.js"></script>
+  <script src="js/heart.js"></script>
+  <script src="js/antsim.js"></script>
+  <script src="js/ants.js"></script>
+  <script src="js/raymath.js"></script>
+  <script src="js/rainbow.js"></script>
+</body>
+</html>
